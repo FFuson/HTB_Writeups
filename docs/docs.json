@@ -793,6 +793,17 @@
                 ]
               },
               {
+                "group": "Mcp",
+                "pages": [
+                  "portswigger/labs/mcp/broken-access-control-in-an-mcp-tool",
+                  "portswigger/labs/mcp/mcp-oauth-account-takeover-via-dynamic-client-registration",
+                  "portswigger/labs/mcp/mcp-server-authentication-fails-open",
+                  "portswigger/labs/mcp/mcp-server-hides-tools-without-restricting-them",
+                  "portswigger/labs/mcp/mcp-session-id-used-for-authentication",
+                  "portswigger/labs/mcp/sql-injection-in-an-mcp-tool"
+                ]
+              },
+              {
                 "group": "NoSQL Injection",
                 "pages": [
                   "portswigger/labs/nosql-injection/nosql-injection-bypass-authentication",
@@ -2842,6 +2853,17 @@
                   "en/portswigger/labs/logic-flaws/examples-logic-flaws-insufficient-workflow-validation",
                   "en/portswigger/labs/logic-flaws/examples-logic-flaws-low-level",
                   "en/portswigger/labs/logic-flaws/examples-logic-flaws-weak-isolation-on-dual-use-endpoint"
+                ]
+              },
+              {
+                "group": "Mcp",
+                "pages": [
+                  "en/portswigger/labs/mcp/broken-access-control-in-an-mcp-tool",
+                  "en/portswigger/labs/mcp/mcp-oauth-account-takeover-via-dynamic-client-registration",
+                  "en/portswigger/labs/mcp/mcp-server-authentication-fails-open",
+                  "en/portswigger/labs/mcp/mcp-server-hides-tools-without-restricting-them",
+                  "en/portswigger/labs/mcp/mcp-session-id-used-for-authentication",
+                  "en/portswigger/labs/mcp/sql-injection-in-an-mcp-tool"
                 ]
               },
               {

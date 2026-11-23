@@ -784,7 +784,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=e9lVyFH7-4o"
+        "url": "https://www.youtube.com/watch?v=lP-E5vmZNC0"
       },
       {
         "autor": "0xdf",
@@ -1407,6 +1407,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2018/07/15/htb-bart.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=ZDx3Y2RolZs"
       }
     ],
     "summary": "Subdomain enum → log poisoning UA → SeImpersonatePrivilege",
@@ -2188,7 +2194,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=_w-ktFZX9II"
+        "url": "https://www.youtube.com/watch?v=ylQdRCINpj0"
       }
     ],
     "summary": "XXE PHP wrapper → file read → sudo Python script",
@@ -2652,12 +2658,6 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2022/07/23/htb-catch.html"
-      },
-      {
-        "autor": "El Pingüino de Mario",
-        "idioma": "ES",
-        "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=gh8zdCQVGlk"
       }
     ],
     "summary": "APK analysis → Cachet SSTI RCE → cron job privesc",
@@ -3061,7 +3061,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=WW1Xd6OK0O0"
+        "url": "https://www.youtube.com/watch?v=kFfYHmLmwVc"
       },
       {
         "autor": "0xdf",
@@ -4171,7 +4171,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=5nnJq_IWJog"
+        "url": "https://www.youtube.com/watch?v=NWVJ2b0D1r8"
       },
       {
         "autor": "0xdf",
@@ -5285,7 +5285,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=Exl4P3fsF7U"
+        "url": "https://www.youtube.com/watch?v=H6QfYGeGdGQ"
       },
       {
         "autor": "0xdf",
@@ -5297,7 +5297,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=qLeeLRn9Z78"
+        "url": "https://www.youtube.com/watch?v=tsDQYxTYsYo"
       }
     ],
     "summary": "SQLi error → SSTI → docker breakout → pivot",
@@ -5430,7 +5430,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=HQkDL-xh7es"
+        "url": "https://www.youtube.com/watch?v=ZfPVGJGkORQ"
       },
       {
         "autor": "0xdf",
@@ -5505,12 +5505,6 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2019/07/06/htb-hackback.html"
-      },
-      {
-        "autor": "El Pingüino de Mario",
-        "idioma": "ES",
-        "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=5zPIpMZI1ks"
       }
     ],
     "summary": "Gophish log poisoning → reGeorg SOCKS → cron + SeImpersonate",
@@ -6833,7 +6827,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=YB6rgTcR-J4"
+        "url": "https://www.youtube.com/watch?v=1klneIHECqY"
       },
       {
         "autor": "0xdf",
@@ -8257,7 +8251,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20NodeBlog"
+        "url": "https://www.youtube.com/watch?v=ahzOprfN--Y"
       },
       {
         "autor": "0xdf",
@@ -8788,7 +8782,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=z6nJNr8AFTU"
+        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20OpenSource"
       },
       {
         "autor": "0xdf",
@@ -9931,7 +9925,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=5zPIpMZI1ks"
+        "url": "https://www.youtube.com/watch?v=lbrs2-D57hA"
       }
     ],
     "summary": "HTTP/3 enum → Esigate ESI injection RCE → POS print server hijack",
@@ -10068,7 +10062,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=5zPIpMZI1ks"
+        "url": "https://www.youtube.com/watch?v=F6e2LSqZwvY"
       }
     ],
     "summary": "Office macro phishing → WinRAR ACE exploit → GHIDRA XXE privesc",
@@ -11348,7 +11342,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=137XmnAfJdo"
+        "url": "https://www.youtube.com/watch?v=wDJWJx0hBrI"
       }
     ],
     "summary": "Kerberoasting + PFX → ReadGMSAPassword → GenericAll → DA",
@@ -11725,7 +11719,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=tVXGM10kRwY"
+        "url": "https://www.youtube.com/watch?v=CYeVUmOar3I"
       },
       {
         "autor": "0xdf",
@@ -12308,7 +12302,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=FZU4MG1XzgI"
+        "url": "https://www.youtube.com/watch?v=C06r6DfCxpA"
       }
     ],
     "summary": "Referer XSS → AWS Lambda + LocalStack RCE → custom 0day privesc",
@@ -12702,12 +12696,6 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2019/09/28/htb-swagshop.html"
-      },
-      {
-        "autor": "El Pingüino de Mario",
-        "idioma": "ES",
-        "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=lbrs2-D57hA"
       }
     ],
     "summary": "Magento Froghopper RCE → sudo wildcard privesc",
@@ -13018,7 +13006,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=yQgtDoCDAYk"
+        "url": "https://www.youtube.com/watch?v=u2-te8n2WbY"
       },
       {
         "autor": "0xdf",
@@ -13353,7 +13341,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=JfonPpbX-oI"
+        "url": "https://www.youtube.com/watch?v=FbTxPz_GA4o"
       },
       {
         "autor": "0xdf",
@@ -13431,7 +13419,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=gWTGGfl9ajQ"
+        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20TimeLapse"
       },
       {
         "autor": "0xdf",
@@ -14674,7 +14662,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=8XmTz3A5rUo"
+        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Zetta"
       },
       {
         "autor": "0xdf",
