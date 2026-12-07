@@ -652,12 +652,6 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2021/04/10/htb-apt.html"
-      },
-      {
-        "autor": "El Pingüino de Mario",
-        "idioma": "ES",
-        "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=ZDx3Y2RolZs"
       }
     ],
     "summary": "RPC IPv6 enum → SMB hash spray → NTDS dump → DA",
@@ -1066,7 +1060,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=kZ0x5K3msWg"
+        "url": "https://www.youtube.com/watch?v=42xmXJJarbI"
       }
     ],
     "summary": "FastAPI abuse → JWT forge → exec endpoint RCE",
@@ -1128,7 +1122,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=XROkuXKgeg8"
+        "url": "https://www.youtube.com/watch?v=446sWtb5bc4"
       },
       {
         "autor": "0xdf",
@@ -1203,6 +1197,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2020/07/07/htb-bank.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=gh8zdCQVGlk"
       }
     ],
     "summary": "AXFR → file upload RCE → SUID emergency.sh",
@@ -1820,6 +1820,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2020/06/30/htb-blocky.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=VEmesgWmEUI"
       }
     ],
     "summary": "WordPress + JAR decompile (creds) → sudo privesc",
@@ -3208,7 +3214,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Cronos"
+        "url": "https://www.youtube.com/watch?v=CYeVUmOar3I"
       },
       {
         "autor": "0xdf",
@@ -3527,7 +3533,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=42xmXJJarbI"
+        "url": "https://www.youtube.com/watch?v=atufJFvYogc"
       }
     ],
     "summary": "Brute force + SSRF Wfuzz → memcached creds → SUID ltrace privesc",
@@ -3688,7 +3694,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Devel"
+        "url": "https://www.youtube.com/watch?v=2LNyAbroZUk"
       },
       {
         "autor": "0xdf",
@@ -5279,7 +5285,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=H6QfYGeGdGQ"
+        "url": "https://www.youtube.com/watch?v=zOK_EzOyMN0"
       },
       {
         "autor": "0xdf",
@@ -5698,7 +5704,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Hawk"
+        "url": "https://www.youtube.com/watch?v=UGd9JE1ZXUI"
       },
       {
         "autor": "0xdf",
@@ -7063,6 +7069,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2021/08/07/htb-love.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=PO07GaGtzoY"
       }
     ],
     "summary": "SSRF → Voting System exploit → AlwaysInstallElevated MSI",
@@ -8325,7 +8337,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=d7FCnR6YS_E"
+        "url": "https://www.youtube.com/watch?v=Ulb2rm2qbJY"
       },
       {
         "autor": "0xdf",
@@ -8343,7 +8355,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=lCsmw_sPdD8"
+        "url": "https://www.youtube.com/watch?v=VEmesgWmEUI"
       }
     ],
     "summary": "JWT Flask-Unsign → md-to-pdf 4.1.0 RCE → privesc",
@@ -8930,12 +8942,6 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2022/04/09/htb-overflow.html"
-      },
-      {
-        "autor": "El Pingüino de Mario",
-        "idioma": "ES",
-        "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=C06r6DfCxpA"
       }
     ],
     "summary": "Padding oracle + SQLi → Exiftool RCE → DNS hijack cron + BOF",
@@ -9583,7 +9589,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=JpzREo7XLOY"
+        "url": "https://www.youtube.com/watch?v=bv08UcIL1po"
       },
       {
         "autor": "0xdf",
@@ -9794,6 +9800,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2022/02/03/htb-pressed.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=PnH4uwY0X9U"
       }
     ],
     "summary": "WordPress XML-RPC webshell → PwnKit (CVE-2021-4034)",
@@ -10050,7 +10062,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=zP1ZVODCqvw"
+        "url": "https://www.youtube.com/watch?v=F6e2LSqZwvY"
       }
     ],
     "summary": "Office macro phishing → WinRAR ACE exploit → GHIDRA XXE privesc",
@@ -11533,7 +11545,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=wDJWJx0hBrI"
+        "url": "https://www.youtube.com/watch?v=4jRKlWUiqDM"
       }
     ],
     "summary": "JWT API forge → core dump leak → root",
@@ -12279,12 +12291,6 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2022/03/19/htb-stacked.html"
-      },
-      {
-        "autor": "El Pingüino de Mario",
-        "idioma": "ES",
-        "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=C06r6DfCxpA"
       }
     ],
     "summary": "Referer XSS → AWS Lambda + LocalStack RCE → custom 0day privesc",
@@ -12731,7 +12737,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=yTHtLi9YZ2s"
+        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Tabby"
       },
       {
         "autor": "0xdf",
@@ -13329,7 +13335,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=hmtnxLUqRhQ"
+        "url": "https://www.youtube.com/watch?v=JfonPpbX-oI"
       },
       {
         "autor": "0xdf",
@@ -14252,7 +14258,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=UqoVQ4dbYaI"
+        "url": "https://www.youtube.com/watch?v=2tQ3VhdwVsU"
       },
       {
         "autor": "0xdf",
@@ -14264,7 +14270,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=YSeDv5i4V-I"
+        "url": "https://www.youtube.com/watch?v=ZDx3Y2RolZs"
       }
     ],
     "summary": "SQLi error + INTO OUTFILE → PHP webshell → root",
@@ -14644,7 +14650,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Zetta"
+        "url": "https://www.youtube.com/watch?v=8XmTz3A5rUo"
       },
       {
         "autor": "0xdf",
