@@ -294,7 +294,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=a29TXlGO0AA"
+        "url": "https://www.youtube.com/watch?v=5BN4GI53gAA"
       },
       {
         "autor": "0xdf",
@@ -652,6 +652,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2021/04/10/htb-apt.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=ZDx3Y2RolZs"
       }
     ],
     "summary": "RPC IPv6 enum → SMB hash spray → NTDS dump → DA",
@@ -2452,7 +2458,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=atufJFvYogc"
+        "url": "https://www.youtube.com/watch?v=5au8NIucHYc"
       }
     ],
     "summary": "OpenEMR auth bypass + SQLi RCE → docker group privesc",
@@ -3393,7 +3399,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=51JQg202csw"
+        "url": "https://www.youtube.com/watch?v=2tQ3VhdwVsU"
       },
       {
         "autor": "0xdf",
@@ -3533,7 +3539,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=atufJFvYogc"
+        "url": "https://www.youtube.com/watch?v=42xmXJJarbI"
       }
     ],
     "summary": "Brute force + SSRF Wfuzz → memcached creds → SUID ltrace privesc",
@@ -5498,7 +5504,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=B9nozi1PrhY"
+        "url": "https://www.youtube.com/watch?v=XROkuXKgeg8"
       },
       {
         "autor": "0xdf",
@@ -7307,7 +7313,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=RrclUhMYHh4"
+        "url": "https://www.youtube.com/watch?v=Alx5KQWq7ZM"
       },
       {
         "autor": "0xdf",
@@ -7547,7 +7553,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=-loZwD39ifc"
+        "url": "https://www.youtube.com/watch?v=Ulb2rm2qbJY"
       },
       {
         "autor": "0xdf",
@@ -9857,7 +9863,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=FbGG_cyLUAc"
+        "url": "https://www.youtube.com/watch?v=42xmXJJarbI"
       }
     ],
     "summary": "MSSQL macro + xp_cmdshell → cached GPP cpassword → DA",
@@ -11342,7 +11348,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=137XmnAfJdo"
+        "url": "https://www.youtube.com/watch?v=wDJWJx0hBrI"
       }
     ],
     "summary": "Kerberoasting + PFX → ReadGMSAPassword → GenericAll → DA",
@@ -12291,6 +12297,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2022/03/19/htb-stacked.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=FZU4MG1XzgI"
       }
     ],
     "summary": "Referer XSS → AWS Lambda + LocalStack RCE → custom 0day privesc",
@@ -12737,7 +12749,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Tabby"
+        "url": "https://www.youtube.com/watch?v=yTHtLi9YZ2s"
       },
       {
         "autor": "0xdf",
@@ -13606,7 +13618,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=YB6rgTcR-J4"
+        "url": "https://www.youtube.com/@ippsec/search?query=HackTheBox%20Toolbox"
       },
       {
         "autor": "0xdf",
@@ -14258,7 +14270,7 @@
         "autor": "IppSec",
         "idioma": "EN",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=2tQ3VhdwVsU"
+        "url": "https://www.youtube.com/watch?v=UqoVQ4dbYaI"
       },
       {
         "autor": "0xdf",
@@ -14270,7 +14282,7 @@
         "autor": "El Pingüino de Mario",
         "idioma": "ES",
         "formato": "Vídeo",
-        "url": "https://www.youtube.com/watch?v=ZDx3Y2RolZs"
+        "url": "https://www.youtube.com/watch?v=YSeDv5i4V-I"
       }
     ],
     "summary": "SQLi error + INTO OUTFILE → PHP webshell → root",
@@ -14407,6 +14419,12 @@
         "idioma": "EN",
         "formato": "Texto",
         "url": "https://0xdf.gitlab.io/2019/12/07/htb-wall.html"
+      },
+      {
+        "autor": "El Pingüino de Mario",
+        "idioma": "ES",
+        "formato": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=4jRKlWUiqDM"
       }
     ],
     "summary": "Centreon API brute + RCE → Screen 4.5.0 SUID privesc",
